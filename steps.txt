@@ -1,0 +1,10 @@
+find chrome location and cd into it through cmd("C:\Program Files\Google\Chrome\Application")
+Run
+"C:\Program Files\Google\Chrome\Application\chrome.exe" ^
+--remote-debugging-port=8989 ^
+--user-data-dir="C:\Users\user\ChromeDebugProfile" ^
+--profile-directory="AutomationProfile"
+
+now run itu_bot.py
+
+now ur evaluation form is filled successfully
